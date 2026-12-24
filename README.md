@@ -8,5 +8,5 @@ Homebrew formulae for tools from [tsugumi-sys](https://github.com/tsugumi-sys).
 
 ```sh
 brew install tsugumi-sys/tap/koyomi
-koyomi --help
+kym --help
 ```
